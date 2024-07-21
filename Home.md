@@ -1,4 +1,4 @@
-_HERENCIA_
+_HERENCIA_### 
 Permite crear una nueva clase a partir de una existente. La nueva clase hereda los atributos y métodos de la clase base, permitiendo reutilizar el código y extender sus funcionalidades.
 
 Características:
